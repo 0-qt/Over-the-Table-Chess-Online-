@@ -1,2 +1,2 @@
-# Over-the-Table-Chess-Online-
-This repository is to make over the table chess , online (Player vs Player hopefully soon, Only player vs Bot right now)
+# What is this project about?
+We are making Over the Table chess online, we have made it so instead of regular 2D Chess with subscriptions just to review your game, we've made 3D Chess, no subscriptions.
