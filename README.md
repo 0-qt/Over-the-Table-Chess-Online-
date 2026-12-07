@@ -1,2 +1,2 @@
 # What is this project about?
-We are making Over the Table chess online, we have made it so instead of regular 2D Chess with subscriptions just to review your game, we've made 3D Chess, no subscriptions.
+We are making Over the Table chess online, we have made it so instead of regular 2D Chess with subscriptions just to review your game, we've made 3D Chess, no subscriptions, oh and to mention it's completely offline, well for now as we are working on PvP instead of PvB
